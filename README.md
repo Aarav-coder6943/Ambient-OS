@@ -5,6 +5,11 @@ It is not a replacement for Windows; it's a beautiful productivity workspace tha
 above your desktop with glass windows, a Raycast-style launcher, and a fully customizable
 dashboard.
 
+
+## Screenshots
+
+![Ambient OS - Iron Man style HUD mirror](docs/screenshots/hud_mirror.png)
+
 ## Quick start
 
 ```
